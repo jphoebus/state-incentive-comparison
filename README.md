@@ -22,10 +22,9 @@ For most states, the sales tax exemption on data center equipment is the primary
 
 ## What to watch
 
-- Virginia's Joint Subcommittee on Tax Policy reports on the exemption by December 15, 2026.
 - January 2027: Pennsylvania's 2027–28 session begins; repeal of the exemption would need to be reintroduced.
+- January 2027: Virginia's General Assembly takes up the subcommittee's options for the exemption, from ending it early to narrowing or extending it.
 - Maryland's General Assembly returns in January with repeal on the table.
-- Ohio's Joint Data Center Committee will shape whether and how the paused program resumes.
 - Georgia's 2027 session is widely expected to revisit the exemption.
 - Pending: Gov. DeWine's action on HB 176.
 
