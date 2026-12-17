@@ -27,6 +27,7 @@ For most states, the sales tax exemption on data center equipment is the primary
 - Maryland's General Assembly returns in January with repeal on the table.
 - Ohio's Joint Data Center Committee will shape whether and how the paused program resumes.
 - Georgia's 2027 session is widely expected to revisit the exemption.
+- Pending: Gov. DeWine's action on HB 176.
 
 Across all five states, a key question is whether the next round of changes focuses on who qualifies, or on what states require in return: reporting, evaluation, and conditions tied to energy and water use.
 
