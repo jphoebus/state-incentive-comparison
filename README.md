@@ -1,6 +1,6 @@
 # State Data Center Incentives: A Five-State Comparison
 
-A side-by-side comparison of the sales and use tax exemptions that Pennsylvania, Virginia, Ohio, Maryland, and Georgia offer data centers, current as of December 31, 2026.
+A side-by-side comparison of the sales and use tax exemptions that Pennsylvania, Virginia, Ohio, Maryland, and Georgia offer data centers, current as of January 1, 2027.
 
 **Interactive version:** [jphoebus.github.io/state-incentive-comparison](https://jphoebus.github.io/state-incentive-comparison/)
 
@@ -23,10 +23,9 @@ For most states, the sales tax exemption on data center equipment is the primary
 ## What to watch
 
 - January 2027: Pennsylvania's 2027–28 session begins; repeal of the exemption would need to be reintroduced.
-- January 2027: Virginia's General Assembly takes up the subcommittee's options for the exemption, from ending it early to narrowing or extending it.
+- January 2027: Virginia's General Assembly takes up the subcommittee's options for the exemption, from ending it early to narrowing or extending it. SB 893 would end the exemption on and after July 1, 2027.
 - Maryland's General Assembly returns in January with repeal on the table.
 - Georgia's 2027 session is widely expected to revisit the exemption.
-- Pending: Gov. DeWine's action on HB 176.
 
 Across all five states, a key question is whether the next round of changes focuses on who qualifies, or on what states require in return: reporting, evaluation, and conditions tied to energy and water use.
 
